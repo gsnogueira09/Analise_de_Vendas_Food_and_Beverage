@@ -10,6 +10,11 @@ Os seguintes arquivos estão disponíveis no repositório:
   1. Base principal (base_processo_seletivo_dataside.xlsx)
   2. Final Report (Food_n_Beverage.pbix)
 
+Premissas de construção do relatório
+1. Havia parte do título das colunas dentro de uma linha de dados. Essas linhas foram substituídas por valores nulos.
+2. Havia vários valores nulos no dataset. Porém, eram em segmentos que não invalidavam a linha de dados como um todo. Mesmo sem os dados de uma categoria, ainda era possível analisá-los sob outro prisma.
+3. Os cálculos referentes às vendas foram todos feitos considerando a retirada das devoluções.
+
 Principais conclusões:
 1. Lucro Bruto superior a R$ 2 milhões, indicando forte capacidade de geração de resultado.
 2. Margem de Lucro Bruto de 41,4%, demonstrando boa eficiência operacional.
@@ -31,6 +36,11 @@ In the repository are attached the following files:
   1. Main database (base_processo_seletivo_dataside.xlsx)
   2. Final Report (Food_n_Beverage.pbix)
 
+Report Building Assumptions
+1. Part of the column headers appeared within a data row. These rows were replaced with null values.
+2. There were several null values in the dataset; however, they were in fields that did not invalidate the entire data row. Even without the information from a specific category, the records could still be analyzed from other perspectives.
+3. All sales-related calculations were performed considering the removal of returned items.
+
 Main conclusions:
 
 1.Gross Profit exceeding BRL 2 million.
@@ -42,3 +52,4 @@ Main conclusions:
 7. Retail is the leading channel in sales volume, followed by Distributors and Online.
 8. In the category breakdown, Grocery leads total revenue.
 9. Wheat flour is the most significant product in the portfolio, with the highest contribution to revenue.
+
